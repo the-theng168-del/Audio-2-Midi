@@ -1,0 +1,6 @@
+{
+  "name": "Audio2Midi",
+  "description": "Convert audio files and live recordings into accurate multi-option MIDI tracks with Gemini AI enhancement and local offline DSP processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
